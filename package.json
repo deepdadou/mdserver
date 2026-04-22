@@ -10,7 +10,12 @@
     "start": "node src/index.js",
     "dev": "node src/index.js"
   },
-  "keywords": ["markdown", "preview", "server", "livereload"],
+  "keywords": [
+    "markdown",
+    "preview",
+    "server",
+    "livereload"
+  ],
   "author": "Mike Wang",
   "license": "MIT",
   "dependencies": {
